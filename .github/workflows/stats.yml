@@ -1,0 +1,29 @@
+name: Update GitHub stats
+on:
+  schedule:
+    - cron: '27 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: profile-stats
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Count public contributions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 stats.py
+      - name: Publish changed stats
+        run: |
+          git diff --check
+          if git diff --quiet -- profile.svg; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh profile statistics" -- profile.svg
+          git push origin HEAD:main

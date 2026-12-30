@@ -73,15 +73,12 @@
     <path stroke="#8b949e" d="M582 309.8H1058"/>
     <text x="428" y="339.4"><tspan class="dots">- </tspan><tspan class="key">ImagineArt:</tspan><tspan class="dots"> ..................................</tspan><tspan x="1058" text-anchor="end" class="rank">#1 Contributor</tspan></text>
 
-    <text class="heading" x="428" y="386.8">- Contact</text>
-    <path stroke="#8b949e" d="M538 380.8H1058"/>
-    <text x="428" y="410.4"><tspan class="dots">- </tspan><tspan class="key">Email:</tspan><tspan class="dots"> ............................</tspan><tspan x="1058" text-anchor="end">daniyalsalmantt@gmail.com</tspan></text>
-    <text x="428" y="434.0"><tspan class="dots">- </tspan><tspan class="key">LinkedIn:</tspan><tspan class="dots"> ...............</tspan><tspan x="1058" text-anchor="end">linkedin.com/in/daniyal-s-500b82330</tspan></text>
-    <text x="428" y="457.7"><tspan class="dots">- </tspan><tspan class="key">X:</tspan><tspan class="dots"> ...............................................</tspan><tspan x="1058" text-anchor="end">@daniyals_</tspan></text>
-
-    <text class="heading" x="428" y="505.0">- GitHub Stats</text>
-    <path stroke="#8b949e" d="M593 499.0H1058"/>
-    <text x="428" y="528.6"><tspan class="dots">- </tspan><tspan class="key">Public repos:</tspan><tspan class="dots"> ............................................</tspan><tspan x="1058" text-anchor="end">32</tspan></text>
-    <text x="428" y="552.3"><tspan class="dots">- </tspan><tspan class="key">Followers:</tspan><tspan class="dots"> ................................................</tspan><tspan x="1058" text-anchor="end">9</tspan></text>
+    <text class="heading" x="428" y="414">- GitHub Stats</text>
+    <path stroke="#8b949e" d="M593 408H1058"/>
+    <!-- stats:start -->
+    <text x="428" y="453"><tspan class="dots">- </tspan><tspan class="key">Repos:</tspan> <tspan class="dots">.....</tspan> 32 {<tspan class="key">Contributed:</tspan> 33} <tspan x="805">| </tspan><tspan class="key">Stars:</tspan> <tspan class="dots">.........</tspan> 21</text>
+    <text x="428" y="492"><tspan class="dots">- </tspan><tspan class="key">Commits:</tspan> <tspan class="dots">.....................</tspan> 169 <tspan x="805">| </tspan><tspan class="key">Followers:</tspan> <tspan class="dots">......</tspan> 9</text>
+    <text x="428" y="531"><tspan class="dots">- </tspan><tspan class="key">Lines of Code on GitHub:</tspan> <tspan class="dots">.</tspan> 593,094 (<tspan fill="#56d364">637,633++</tspan>, <tspan fill="#ff6464">44,539--</tspan>)</text>
+    <!-- stats:end -->
   </g>
 </svg>
