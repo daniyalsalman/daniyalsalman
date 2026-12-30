@@ -1,3 +1,6 @@
+[![ImagineArt Top 3 Legend](https://oss.imagine.art/badge/daniyalsalman.svg)](https://oss.imagine.art/cert/IA-2026-T50-C0A4D055)
+
+
 - 👀 I’m interested in software development, user interface design and almost every thing 
 - 🌱 I’m currently balancing time between self and skill development
 - 💞️ I’m looking to collaborate on different projects
