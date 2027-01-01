@@ -77,8 +77,8 @@
     <path stroke="#8b949e" d="M593 408H1058"/>
     <!-- stats:start -->
     <text x="428" y="453"><tspan class="dots">- </tspan><tspan class="key">Repos:</tspan> <tspan class="dots">.....</tspan> 32 {<tspan class="key">Contributed:</tspan> 33} <tspan x="805">| </tspan><tspan class="key">Stars:</tspan> <tspan class="dots">.........</tspan> 21</text>
-    <text x="428" y="492"><tspan class="dots">- </tspan><tspan class="key">Commits:</tspan> <tspan class="dots">.....................</tspan> 170 <tspan x="805">| </tspan><tspan class="key">Followers:</tspan> <tspan class="dots">......</tspan> 9</text>
-    <text x="428" y="531"><tspan class="dots">- </tspan><tspan class="key">Lines of Code on GitHub:</tspan> <tspan class="dots">.</tspan> 593,231 (<tspan fill="#56d364">637,780++</tspan>, <tspan fill="#ff6464">44,549--</tspan>)</text>
+    <text x="428" y="492"><tspan class="dots">- </tspan><tspan class="key">Commits:</tspan> <tspan class="dots">.....................</tspan> 173 <tspan x="805">| </tspan><tspan class="key">Followers:</tspan> <tspan class="dots">......</tspan> 9</text>
+    <text x="428" y="531"><tspan class="dots">- </tspan><tspan class="key">Lines of Code on GitHub:</tspan> <tspan class="dots">.</tspan> 593,729 (<tspan fill="#56d364">638,310++</tspan>, <tspan fill="#ff6464">44,581--</tspan>)</text>
     <!-- stats:end -->
   </g>
 </svg>
